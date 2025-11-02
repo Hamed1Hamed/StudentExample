@@ -1,3 +1,6 @@
 print("Hello World")
 print("Hello World 2" )
 # this is the second version of our website
+# create sum function
+def sum(x,y):
+    return x + y
