@@ -4,3 +4,6 @@ print("Hello World 2" )
 # create sum function
 def sum(x,y):
     return x + y
+
+
+print(sum(1, 2))
